@@ -1,0 +1,52 @@
+{
+  "$schema": "https://skills.local/lifestyle-personal/progression.schema.json",
+  "cluster": "lifestyle-personal",
+  "skill_id": 237,
+  "name": "zero-waste-household-manager",
+  "tagline": "Transform your household into a zero-waste home with evidence-based circular living guidance",
+  "phases": {
+    "0": {"name": "Research & Skill Architecture", "status": "complete"},
+    "1": {"name": "Core Sub-Skills", "status": "complete"},
+    "2": {"name": "Main Harness + Quality Gates", "status": "complete"},
+    "3": {"name": "SECOND-KNOWLEDGE-BRAIN Pipeline", "status": "complete"},
+    "3b": {"name": "knowledge_updater.py crawl4ai pipeline", "status": "complete"},
+    "4": {"name": "Testing & Validation", "status": "complete"},
+    "5": {"name": "Integration & Cross-Skill Wiring", "status": "complete"}
+  },
+  "milestones": {
+    "M0": "Architecture Frozen - complete",
+    "M1": "All Sub-Skills Runnable - complete",
+    "M2": "Full Harness End-to-End - complete",
+    "M3": "Self-Updating Knowledge Base Live - complete",
+    "M4": "Test Coverage >= 8 Scenarios - complete",
+    "M5": "Cross-Cluster Integration - complete",
+    "SHIP": "Skill Published to .claude/skills/ - ready"
+  },
+  "status": "completed",
+  "completed_at": "2026-07-06",
+  "artifacts": [
+    "CLAUDE.md",
+    "PROJECT-detail.md",
+    "PROJECT-DEVELOPMENT-PHASE-TRACKING.md",
+    "SECOND-KNOWLEDGE-BRAIN.md",
+    "skills/main.md",
+    "skills/sub-profile-intake.md",
+    "skills/sub-waste-auditor.md",
+    "skills/sub-circular-planner.md",
+    "skills/sub-improvement-roadmap.md",
+    "schema/household-profile.schema.json",
+    "tools/knowledge_updater.py",
+    "tools/requirements.txt",
+    "tests/test-scenarios.md",
+    "tests/smoke_test.py",
+    "README.md",
+    "LICENSE"
+  ],
+  "smoke_test": {
+    "script": "tests/smoke_test.py",
+    "fixtures": 7,
+    "gate_checks": 49,
+    "passed": 49,
+    "failed": 0
+  }
+}
